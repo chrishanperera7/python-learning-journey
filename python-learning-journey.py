@@ -15,7 +15,7 @@ print(a % b)
 print(a // b)
 print(a ** b)
 print(a * name)
-a += 5
+a += 10
 print(a)
 print(str(a) + name)
 
